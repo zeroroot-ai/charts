@@ -165,7 +165,7 @@ jobs:
           path: hosted
           token: ${{ secrets.GH_PAT_PLATFORM_RO }}
 
-      - uses: azure/setup-helm@9bc31f4ebc9c6b171d7bfbaa5d006ae7abdb4310  # v5
+      - uses: azure/setup-helm@2f5e7bc67f1f9972ab16657bb795f36d8f04de0e  # v5
         with:
           version: v3.18.4
 
@@ -220,7 +220,7 @@ jobs:
       # A kind cluster on a GitHub-hosted runner hits the default inotify
       # limits, and the kubelet loses pod logs (gibson#1331). Raise them before
       # the first step that starts kind (make substrate ENV=kind, below).
-      - uses: zeroroot-ai/.github/.github/actions/raise-inotify-limits@78606607ff7c6192237bb05b4610af6bbe16e8ee # v0.22.0
+      - uses: zeroroot-ai/.github/.github/actions/raise-inotify-limits@88cbc77697ff7143c98f29f3c4d80a93a666d601 # v0.23.0
 
       - name: Stage 0 — the bucket, the relay and the keyring
         working-directory: hosted
